@@ -130,6 +130,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
         />
         {children}
+        {/* Belline receptionist widget (staging) — added 2026-10-26 */}
+        <script
+          src="https://belline-staging.up.railway.app/embed.js"
+          data-belline="be_W8b7fES0uHnP"
+          data-mode="both"
+          async
+        />
       </body>
     </html>
   );
