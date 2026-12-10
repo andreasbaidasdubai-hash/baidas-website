@@ -95,7 +95,7 @@ const PROJECT_ORDER = [
 ];
 /* Build phase / status per project (keyed by canonical name). */
 const PROJECT_STATUS: Record<string, string> = {
-  "Silvestris, Zürich": "aushub",
+  "Silvestris, Zürich": "rohbau",
   "Ramhan Island": "rohbau",
   "The Cape, Al Barari": "rohbau",
   "Seamont Autograph, Reem Island": "aushub",
@@ -344,7 +344,7 @@ function FeatureVideo({ src, poster, label, sub }: { src: string; poster: string
         <source src={src} type="video/mp4" />
       </video>
       <span style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "clamp(2.5rem,6vw,4rem) clamp(1.5rem,5vw,4rem) clamp(1.25rem,3vw,2rem)", background: "linear-gradient(to top, rgba(14,27,42,0.6), rgba(14,27,42,0))", pointerEvents: "none", textAlign: "left" }}>
-        <span style={{ display: "block", fontFamily: "var(--font-cormorant)", fontWeight: 300, fontSize: "clamp(1.8rem,4vw,3rem)", lineHeight: 1.1, letterSpacing: "-0.01em", color: "#fff" }}>{label}</span>
+        <span style={{ display: "block", fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "clamp(1.8rem,4vw,3rem)", lineHeight: 1.1, letterSpacing: "-0.03em", color: "#fff" }}>{label}</span>
         {sub && <span style={{ display: "block", marginTop: 8, fontFamily: "var(--font-geist-sans)", fontSize: 11, letterSpacing: "0.24em", textTransform: "uppercase", color: "rgba(255,255,255,0.75)" }}>{sub}</span>}
       </span>
     </div>
@@ -386,7 +386,7 @@ function ProjectCard({ project, statusLabel, statusDone, onOpen }: { project: { 
           {statusLabel}
         </span>
       )}
-      <span style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "2.6rem 1.1rem 0.95rem", lineHeight: 1.2, textAlign: "left", background: "linear-gradient(to top, rgba(14,27,42,0.85), rgba(14,27,42,0))", color: "#fff", fontFamily: "var(--font-cormorant)", fontWeight: 400, fontSize: "1.18rem", letterSpacing: "0.005em", pointerEvents: "none", zIndex: 2 }}>{project.name}</span>
+      <span style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "2.6rem 1.1rem 0.95rem", lineHeight: 1.2, textAlign: "left", background: "linear-gradient(to top, rgba(14,27,42,0.85), rgba(14,27,42,0))", color: "#fff", fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "1.18rem", letterSpacing: "-0.01em", pointerEvents: "none", zIndex: 2 }}>{project.name}</span>
       {n > 1 && (
         <>
           <button aria-label="Vorheriges Bild" onClick={() => step(-1)}
@@ -706,7 +706,7 @@ export default function Home() {
         <Reveal><Eyebrow>{t.aboutLabel}</Eyebrow></Reveal>
         <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr]" style={{ gap: "clamp(2rem,5vw,5rem)", alignItems: "start", marginTop: "clamp(1.25rem,3vw,2.25rem)" }}>
           <Reveal delay={0.08}>
-            <h2 style={{ fontFamily: "var(--font-cormorant)", fontWeight: 300, fontSize: "clamp(2.6rem,6vw,4.5rem)", color: INK, lineHeight: 1.08, letterSpacing: "-0.01em", margin: 0, maxWidth: "12ch" }}>
+            <h2 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "clamp(2.6rem,6vw,4.5rem)", color: INK, lineHeight: 1.08, letterSpacing: "-0.03em", margin: 0, maxWidth: "12ch" }}>
               {t.aboutTitle}
             </h2>
           </Reveal>
@@ -737,7 +737,7 @@ export default function Home() {
           </Reveal>
           <Reveal delay={0.1}>
             <Eyebrow>{t.founderLabel}</Eyebrow>
-            <h3 style={{ fontFamily: "var(--font-cormorant)", fontWeight: 300, fontSize: "clamp(2rem,4vw,3rem)", color: INK, lineHeight: 1.1, letterSpacing: "-0.01em", margin: 0 }}>
+            <h3 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "clamp(2rem,4vw,3rem)", color: INK, lineHeight: 1.1, letterSpacing: "-0.03em", margin: 0 }}>
               {t.founderName}
             </h3>
             <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 11, letterSpacing: "0.22em", textTransform: "uppercase", color: SOFT, margin: "12px 0 26px" }}>
@@ -763,7 +763,7 @@ export default function Home() {
       <section id="akquisition" style={{ padding: "clamp(6rem,12vw,11rem) clamp(1.5rem,5vw,4rem)", maxWidth: 1180, margin: "0 auto" }}>
         <Reveal><Eyebrow>{t.acqLabel}</Eyebrow></Reveal>
         <Reveal delay={0.05}>
-          <h2 style={{ fontFamily: "var(--font-cormorant)", fontWeight: 300, fontSize: "clamp(2.4rem,5vw,3.6rem)", color: INK, lineHeight: 1.08, letterSpacing: "-0.01em", margin: "0 0 2rem" }}>{t.acqTitle}</h2>
+          <h2 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "clamp(2.4rem,5vw,3.6rem)", color: INK, lineHeight: 1.08, letterSpacing: "-0.03em", margin: "0 0 2rem" }}>{t.acqTitle}</h2>
         </Reveal>
         <div className="grid grid-cols-1 lg:grid-cols-2" style={{ gap: "clamp(2rem,5vw,5rem)", marginBottom: "clamp(2rem,4vw,3rem)" }}>
           <Reveal delay={0.1}>
@@ -777,7 +777,7 @@ export default function Home() {
         {/* Co-investment — same layout/style as the Grundstück-anbieten block above */}
         <div style={{ marginTop: "clamp(3.5rem,7vw,5rem)", marginBottom: "clamp(3.5rem,7vw,5.5rem)", paddingTop: "clamp(3rem,6vw,4.5rem)", borderTop: `1px solid ${LINE}` }}>
           <Reveal>
-            <h2 style={{ fontFamily: "var(--font-cormorant)", fontWeight: 300, fontSize: "clamp(2.4rem,5vw,3.6rem)", color: INK, lineHeight: 1.08, letterSpacing: "-0.01em", margin: "0 0 2rem" }}>{t.coTitle}</h2>
+            <h2 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "clamp(2.4rem,5vw,3.6rem)", color: INK, lineHeight: 1.08, letterSpacing: "-0.03em", margin: "0 0 2rem" }}>{t.coTitle}</h2>
           </Reveal>
           <div className="grid grid-cols-1 lg:grid-cols-2" style={{ gap: "clamp(2rem,5vw,5rem)" }}>
             <Reveal delay={0.1}>
@@ -865,7 +865,7 @@ export default function Home() {
         <div style={{ maxWidth: 1180, margin: "0 auto", padding: "0 clamp(1.5rem,5vw,4rem)" }}>
           <Reveal><Eyebrow>{t.projLabel}</Eyebrow></Reveal>
           <Reveal delay={0.05}>
-            <h2 style={{ fontFamily: "var(--font-cormorant)", fontWeight: 300, fontSize: "clamp(2.4rem,5vw,3.6rem)", color: INK, letterSpacing: "-0.01em", margin: "0 0 1.6rem" }}>{t.projTitle}</h2>
+            <h2 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "clamp(2.4rem,5vw,3.6rem)", color: INK, letterSpacing: "-0.03em", margin: "0 0 1.6rem" }}>{t.projTitle}</h2>
           </Reveal>
           <Reveal delay={0.1} style={{ maxWidth: "68ch", marginBottom: "clamp(2.5rem,5vw,4rem)" }}>
             <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY }}>{t.projIntro}</p>
@@ -938,7 +938,7 @@ export default function Home() {
               <div style={{ position: "relative", width: "100%", height: "80vh" }}>
                 <Image src={lb.images[lb.i]} alt={lb.name} fill sizes="100vw" style={{ objectFit: "contain" }} unoptimized />
               </div>
-              <p style={{ textAlign: "center", marginTop: 14, fontFamily: "var(--font-cormorant)", fontWeight: 300, fontSize: "1.5rem", color: "#fff", letterSpacing: "0.01em" }}>
+              <p style={{ textAlign: "center", marginTop: 14, fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "1.5rem", color: "#fff", letterSpacing: "-0.01em" }}>
                 {lb.name}{lb.images.length > 1 && <span style={{ fontSize: "1rem", opacity: 0.6 }}>{"  ·  "}{lb.i + 1} / {lb.images.length}</span>}
               </p>
               <div style={{ display: "flex", justifyContent: "center", gap: 24, marginTop: 18 }}>

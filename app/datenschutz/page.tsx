@@ -14,7 +14,7 @@ const SOFT = "#9A9DA2";
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section style={{ marginTop: "2.5rem" }}>
-      <h2 style={{ fontFamily: "var(--font-cormorant)", fontWeight: 400, fontSize: "clamp(1.5rem,3vw,2rem)", color: INK, margin: "0 0 1rem" }}>{title}</h2>
+      <h2 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, letterSpacing: "-0.025em", fontSize: "clamp(1.5rem,3vw,2rem)", color: INK, margin: "0 0 1rem" }}>{title}</h2>
       <div style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY }}>{children}</div>
     </section>
   );
@@ -27,7 +27,7 @@ export default function DatenschutzPage() {
         <Link href="/" style={{ fontFamily: "var(--font-geist-sans)", fontSize: 12, letterSpacing: "0.14em", textTransform: "uppercase", color: SOFT, textDecoration: "none" }}>
           ← Baidas &amp; Baidas
         </Link>
-        <h1 style={{ fontFamily: "var(--font-cormorant)", fontWeight: 300, fontSize: "clamp(2.4rem,5vw,3.6rem)", color: INK, margin: "1.5rem 0 0.5rem" }}>
+        <h1 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, letterSpacing: "-0.025em", fontSize: "clamp(2.4rem,5vw,3.6rem)", color: INK, margin: "1.5rem 0 0.5rem" }}>
           Datenschutzerklärung
         </h1>
 
