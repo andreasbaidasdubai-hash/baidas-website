@@ -712,7 +712,7 @@ export default function Home() {
           </Reveal>
           <div>
             <Reveal delay={0.12}>
-              <p style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "clamp(1.5rem,2.6vw,2rem)", lineHeight: 1.4, color: INK, margin: "0 0 26px" }}>{amp(t.aboutP[0])}</p>
+              <p style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 400, letterSpacing: "-0.015em", fontSize: "clamp(1.3rem,2.2vw,1.7rem)", lineHeight: 1.45, color: INK, margin: "0 0 26px" }}>{amp(t.aboutP[0])}</p>
             </Reveal>
             <Reveal delay={0.2}><p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY, marginBottom: 22 }}>{t.aboutP[1]}</p></Reveal>
             <Reveal delay={0.3}><p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY, margin: 0 }}>{t.aboutP[2]}</p></Reveal>
@@ -767,7 +767,7 @@ export default function Home() {
         </Reveal>
         <div className="grid grid-cols-1 lg:grid-cols-2" style={{ gap: "clamp(2rem,5vw,5rem)", marginBottom: "clamp(2rem,4vw,3rem)" }}>
           <Reveal delay={0.1}>
-            <p style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "clamp(1.4rem,2.4vw,1.85rem)", lineHeight: 1.45, color: INK, margin: 0 }}>{amp(t.acqP1)}</p>
+            <p style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 400, letterSpacing: "-0.015em", fontSize: "clamp(1.25rem,2vw,1.6rem)", lineHeight: 1.5, color: INK, margin: 0 }}>{amp(t.acqP1)}</p>
           </Reveal>
           <Reveal delay={0.2}>
             <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY, margin: 0 }}>{t.acqP2}</p>
@@ -781,7 +781,7 @@ export default function Home() {
           </Reveal>
           <div className="grid grid-cols-1 lg:grid-cols-2" style={{ gap: "clamp(2rem,5vw,5rem)" }}>
             <Reveal delay={0.1}>
-              <p style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "clamp(1.4rem,2.4vw,1.85rem)", lineHeight: 1.45, color: INK, margin: 0 }}>{amp(t.coLead)}</p>
+              <p style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 400, letterSpacing: "-0.015em", fontSize: "clamp(1.25rem,2vw,1.6rem)", lineHeight: 1.5, color: INK, margin: 0 }}>{amp(t.coLead)}</p>
             </Reveal>
             <Reveal delay={0.2}>
               <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY, margin: 0 }}>{t.coBody}</p>
@@ -808,7 +808,7 @@ export default function Home() {
           <Reveal dir="right" delay={0.15}>
             {sent ? (
               <div style={{ display: "flex", alignItems: "center", minHeight: 280 }}>
-                <p style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "1.9rem", color: INK, maxWidth: "22ch", lineHeight: 1.3 }}>{t.sent}</p>
+                <p style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 400, letterSpacing: "-0.015em", fontSize: "1.6rem", color: INK, maxWidth: "22ch", lineHeight: 1.3 }}>{t.sent}</p>
               </div>
             ) : (
               <form

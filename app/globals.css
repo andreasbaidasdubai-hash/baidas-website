@@ -2,7 +2,7 @@
 
 @theme inline {
   --font-sans:    var(--font-geist-sans), "Geist", system-ui, sans-serif;
-  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-display: var(--font-geist-sans), "Geist", system-ui, sans-serif;
 
   /* Palette — beyond-style: light, editorial, warm */
   --color-bg:    #FFFFFF;   /* page white */
@@ -30,7 +30,7 @@ body {
 ::-webkit-scrollbar-thumb:hover { background: rgba(22,24,26,0.30); }
 
 /* ─── Arabic / RTL ──────────────────────────────────────────────────
-   Cormorant & Geist have no Arabic glyphs, so in RTL mode swap to
+   Geist has no Arabic glyphs, so in RTL mode swap to
    Amiri (headings) and Noto Sans Arabic (text). The brand wordmark
    stays Latin (Poppins). Letter-spacing/uppercase are neutralised so
    the joined Arabic script renders correctly. */

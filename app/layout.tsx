@@ -1,15 +1,7 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Poppins, Amiri, Noto_Sans_Arabic } from "next/font/google";
+import { Poppins, Amiri, Noto_Sans_Arabic } from "next/font/google";
 import { GeistSans } from "geist/font/sans";
 import "./globals.css";
-
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-  display: "swap",
-});
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -123,7 +115,7 @@ const JSON_LD = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="de" className={`${GeistSans.variable} ${cormorant.variable} ${poppins.variable} ${amiri.variable} ${notoArabic.variable}`}>
+    <html lang="de" className={`${GeistSans.variable} ${poppins.variable} ${amiri.variable} ${notoArabic.variable}`}>
       <body>
         <script
           type="application/ld+json"
