@@ -113,6 +113,16 @@
   /* ---------- LOCATION / MAP ---------- */
   .location{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .location .grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .maps{margin-top:clamp(2.5rem,5vw,4rem)}
+  .aerial{margin:0}
+  .aerial .pic{position:relative;line-height:0}
+  .aerial img{width:100%;height:auto;display:block}
+  .aerial .pin{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;line-height:1.2;pointer-events:none}
+  .aerial .pin b{background:#fff;color:var(--ink);font-weight:600;font-size:clamp(11px,1.5vw,15px);padding:7px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+  .aerial .pin i{width:2px;height:clamp(16px,3vw,34px);background:#fff;position:relative}
+  .aerial .pin i::after{content:"";position:absolute;left:50%;bottom:-5px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.35)}
+  .aerial figcaption{margin-top:10px;font-size:12px;color:var(--soft)}
+  .gmap{display:block;width:100%;height:clamp(300px,44vw,480px);border:0;margin-top:22px}
   .mapcard{background:var(--bg);border:1px solid var(--line);padding:14px}
   .mapcard svg{display:block;width:100%;height:auto}
   .places{list-style:none;margin:26px 0 0;padding:0}
@@ -399,6 +409,17 @@
         <li><span class="name"><span class="dot"></span><span data-i18n="lo_airport">Abu Dhabi Intl. Airport</span></span><span class="t" data-i18n="lo_t7">25 min</span></li>
       </ul>
     </div>
+    <div class="wrap maps">
+      <figure class="aerial">
+        <div class="pic">
+          <img src="/grove/saadiyat-aerial.jpg" alt="Saadiyat Cultural District from the air" loading="lazy" width="1550" height="720">
+          <span class="pin" style="left:50.3%;top:37%"><b>Grove Apartments</b><i></i></span>
+        </div>
+        <figcaption data-i18n="lo_map">Visualisation of the Saadiyat Cultural District</figcaption>
+      </figure>
+      <iframe class="gmap" title="Google Maps: Saadiyat Grove" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=24.5356,54.4037+(Grove+Apartments)&z=15&output=embed" allowfullscreen></iframe>
+    </div>
   </section>
 
   <!-- EXPERIENCES -->
@@ -498,7 +519,7 @@
       lo_eyebrow:"Lage",lo_h2:"Kultur, Strand und Boulevard - alles zu Fuß erreichbar.",
       lo_p:"Im Herzen des Saadiyat Cultural District: Museen, Strand und Boulevard nur Minuten entfernt - und der Flughafen eine Viertelstunde weiter.",
       lo_airport:"Flughafen Abu Dhabi",
-      lo_t1:"5 Min. zu Fuß",lo_t2:"4 Min. zu Fuß",lo_t3:"5 Min. zu Fuß",lo_t4:"5 Min. zu Fuß",lo_t5:"5 Min. zu Fuß",lo_t6:"5 Min. zu Fuß",lo_t7:"25 Min.",lo_t8:"5 Min. zu Fuß",
+      lo_t1:"5 Min. zu Fuß",lo_t2:"4 Min. zu Fuß",lo_t3:"5 Min. zu Fuß",lo_t4:"5 Min. zu Fuß",lo_t5:"5 Min. zu Fuß",lo_t6:"5 Min. zu Fuß",lo_t7:"25 Min.",lo_t8:"5 Min. zu Fuß",lo_map:"Visualisierung des Saadiyat Cultural District",
       cd_h2:"Weltklasse-Kultur, direkt vor der Tür.",
       cd_d1:"Jean Nouvels lichtdurchflutete Kuppel - Weltkunst am Wasser. 5 Min. zu Fuß.",
       cd_d7:"Frank Gehrys Museum für moderne und zeitgenössische Kunst, jetzt geöffnet. 5 Min. zu Fuß.",
@@ -529,7 +550,7 @@
       lo_eyebrow:"Emplacement",lo_h2:"Culture, plage et boulevard - le tout à pied.",
       lo_p:"Au cœur du Saadiyat Cultural District : musées, plage et boulevard à quelques minutes - et l'aéroport à un quart d'heure.",
       lo_airport:"Aéroport d'Abu Dhabi",
-      lo_t1:"5 min à pied",lo_t2:"4 min à pied",lo_t3:"5 min à pied",lo_t4:"5 min à pied",lo_t5:"5 min à pied",lo_t6:"5 min à pied",lo_t7:"25 min",lo_t8:"5 min à pied",
+      lo_t1:"5 min à pied",lo_t2:"4 min à pied",lo_t3:"5 min à pied",lo_t4:"5 min à pied",lo_t5:"5 min à pied",lo_t6:"5 min à pied",lo_t7:"25 min",lo_t8:"5 min à pied",lo_map:"Visualisation du Saadiyat Cultural District",
       cd_h2:"Une culture de classe mondiale, à votre porte.",
       cd_d1:"Le dôme baigné de lumière de Jean Nouvel - l'art mondial au bord de l'eau. 5 min à pied.",
       cd_d7:"Le musée d'art moderne et contemporain de Frank Gehry, désormais ouvert. 5 min à pied.",
@@ -560,7 +581,7 @@
       lo_eyebrow:"Ubicación",lo_h2:"Cultura, playa y bulevar - todo a pocos pasos.",
       lo_p:"En el corazón del Saadiyat Cultural District: museos, playa y bulevar a pocos minutos - y el aeropuerto a un cuarto de hora.",
       lo_airport:"Aeropuerto de Abu Dabi",
-      lo_t1:"5 min a pie",lo_t2:"4 min a pie",lo_t3:"5 min a pie",lo_t4:"5 min a pie",lo_t5:"5 min a pie",lo_t6:"5 min a pie",lo_t7:"25 min",lo_t8:"5 min a pie",
+      lo_t1:"5 min a pie",lo_t2:"4 min a pie",lo_t3:"5 min a pie",lo_t4:"5 min a pie",lo_t5:"5 min a pie",lo_t6:"5 min a pie",lo_t7:"25 min",lo_t8:"5 min a pie",lo_map:"Visualización del Saadiyat Cultural District",
       cd_h2:"Cultura de primer nivel, justo a su puerta.",
       cd_d1:"La cúpula bañada de luz de Jean Nouvel - arte mundial junto al mar. 5 min a pie.",
       cd_d7:"El museo de arte moderno y contemporáneo de Frank Gehry, ya abierto. 5 min a pie.",
@@ -591,7 +612,7 @@
       lo_eyebrow:"Расположение",lo_h2:"Культура, пляж и бульвар - всё в пешей доступности.",
       lo_p:"В сердце Saadiyat Cultural District: музеи, пляж и бульвар в нескольких минутах - а аэропорт в четверти часа езды.",
       lo_airport:"Аэропорт Абу-Даби",
-      lo_t1:"5 мин пешком",lo_t2:"4 мин пешком",lo_t3:"5 мин пешком",lo_t4:"5 мин пешком",lo_t5:"5 мин пешком",lo_t6:"5 мин пешком",lo_t7:"25 мин",lo_t8:"5 мин пешком",
+      lo_t1:"5 мин пешком",lo_t2:"4 мин пешком",lo_t3:"5 мин пешком",lo_t4:"5 мин пешком",lo_t5:"5 мин пешком",lo_t6:"5 мин пешком",lo_t7:"25 мин",lo_t8:"5 мин пешком",lo_map:"Визуализация культурного квартала Саадият",
       cd_h2:"Культура мирового уровня - прямо у порога.",
       cd_d1:"Пронизанный светом купол Жана Нувеля - мировое искусство у воды. 5 мин пешком.",
       cd_d7:"Музей современного искусства по проекту Фрэнка Гери, уже открыт. 5 мин пешком.",
@@ -622,7 +643,7 @@
       lo_eyebrow:"位置",lo_h2:"文化、海滩与滨海大道，皆在步行范围内。",
       lo_p:"位于萨迪亚特文化区的中心：博物馆、海滩与滨海大道仅几分钟，机场也只需一刻钟车程。",
       lo_airport:"阿布扎比国际机场",
-      lo_t1:"步行 5 分钟",lo_t2:"步行 4 分钟",lo_t3:"步行 5 分钟",lo_t4:"步行 5 分钟",lo_t5:"步行 5 分钟",lo_t6:"步行 5 分钟",lo_t7:"25 分钟",lo_t8:"步行 5 分钟",
+      lo_t1:"步行 5 分钟",lo_t2:"步行 4 分钟",lo_t3:"步行 5 分钟",lo_t4:"步行 5 分钟",lo_t5:"步行 5 分钟",lo_t6:"步行 5 分钟",lo_t7:"25 分钟",lo_t8:"步行 5 分钟",lo_map:"萨迪亚特文化区效果图",
       cd_h2:"世界级文化，就在门前。",
       cd_d1:"让·努维尔光影交织的穹顶，临水而立的世界艺术。步行 5 分钟。",
       cd_d7:"弗兰克·盖里设计的现当代艺术博物馆，现已开放。步行 5 分钟。",
@@ -653,7 +674,7 @@
       lo_eyebrow:"الموقع",lo_h2:"ثقافة وشاطئ وكورنيش - كلها على بعد خطوات.",
       lo_p:"في قلب حي السعديات الثقافي: المتاحف والشاطئ والكورنيش على بعد دقائق - والمطار على بعد ربع ساعة.",
       lo_airport:"مطار أبوظبي الدولي",
-      lo_t1:"5 دقائق سيراً",lo_t2:"4 دقائق سيراً",lo_t3:"5 دقائق سيراً",lo_t4:"5 دقائق سيراً",lo_t5:"5 دقائق سيراً",lo_t6:"5 دقائق سيراً",lo_t7:"25 دقيقة",lo_t8:"5 دقائق سيراً",
+      lo_t1:"5 دقائق سيراً",lo_t2:"4 دقائق سيراً",lo_t3:"5 دقائق سيراً",lo_t4:"5 دقائق سيراً",lo_t5:"5 دقائق سيراً",lo_t6:"5 دقائق سيراً",lo_t7:"25 دقيقة",lo_t8:"5 دقائق سيراً",lo_map:"تصور للحي الثقافي في السعديات",
       cd_h2:"ثقافة عالمية المستوى، أمام بابك مباشرة.",
       cd_d1:"قبة جان نوفيل الغارقة في الضوء - فن عالمي على الماء. 5 دقائق سيراً.",
       cd_d7:"متحف الفن الحديث والمعاصر من تصميم فرانك جيري، مفتوح الآن. 5 دقائق سيراً.",
