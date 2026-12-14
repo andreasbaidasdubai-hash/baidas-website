@@ -149,7 +149,7 @@ const T = {
     ],
     projLabel: "Immobilien",
     projTitle: "Projekte",
-    projIntro: "Unsere Immobilienprojekte erstrecken sich über Zürich, Dubai und Abu Dhabi. In unserer Rolle als Projektentwickler übernehmen wir den gesamten Prozess – von der Anschaffung der Grundstücke bis hin zur Fertigstellung der Bauvorhaben. Darüber hinaus engagieren wir uns auch als Investoren in Bauprojekten, um deren Erfolg und Rentabilität zu sichern.",
+    projIntro: "Unsere Immobilienprojekte erstrecken sich über Zürich, Dubai und Abu Dhabi. In unserer Rolle als Projektentwickler übernehmen wir den gesamten Prozess - von der Anschaffung der Grundstücke bis hin zur Fertigstellung der Bauvorhaben. Darüber hinaus engagieren wir uns auch als Investoren in Bauprojekten, um deren Erfolg und Rentabilität zu sichern.",
     acqLabel: "Ankauf",
     acqTitle: "Grundstück anbieten",
     acqP1: "Baidas & Baidas kauft bebaubare Grundstücke in guten und sehr guten Wohnlagen in Zürich, Dubai und Abu Dhabi, um auf ihnen besonders hochwertige Eigentumswohnungen oder Einfamilienhäuser zu errichten.",
@@ -158,7 +158,7 @@ const T = {
     coLead: "Sie sind ein etablierter und renommierter Projektentwickler und suchen einen Partner für die Co-Investition in Ihr Vorhaben?",
     coBody: "Baidas & Baidas beteiligt sich als verlässlicher Kapital- und Entwicklungspartner an ausgewählten Bauprojekten in Zürich, Dubai und Abu Dhabi. Wir freuen uns auf eine vertrauliche Kontaktaufnahme.",
     namePh: "Ihr Name", emailPh: "Ihre E-Mail", msgPh: "Ihre Nachricht",
-    send: "Anfrage senden", sent: "Vielen Dank — wir melden uns in Kürze.",
+    send: "Anfrage senden", sent: "Vielen Dank - wir melden uns in Kürze.",
     footerNav: [["Über Uns", "#about"], ["Ankauf", "#akquisition"], ["Immobilien", "#projekte"]],
     close: "Schliessen",
   },
@@ -184,7 +184,7 @@ const T = {
     ],
     projLabel: "Properties",
     projTitle: "Projects",
-    projIntro: "Our real-estate projects span Zürich, Dubai and Abu Dhabi. As project developers we manage the entire process — from acquiring the land through to completion of the buildings. Beyond that, we also act as investors in construction projects to secure their success and profitability.",
+    projIntro: "Our real-estate projects span Zürich, Dubai and Abu Dhabi. As project developers we manage the entire process - from acquiring the land through to completion of the buildings. Beyond that, we also act as investors in construction projects to secure their success and profitability.",
     acqLabel: "Purchase",
     acqTitle: "Offer a property",
     acqP1: "Baidas & Baidas purchases buildable plots in good and very good residential locations in Zürich, Dubai and Abu Dhabi, in order to build particularly high-quality condominiums or single-family homes on them.",
@@ -193,7 +193,7 @@ const T = {
     coLead: "Are you an established and reputable developer seeking a partner to co-invest in your project?",
     coBody: "Baidas & Baidas participates as a reliable capital and development partner in selected construction projects in Zürich, Dubai and Abu Dhabi. We would welcome a confidential conversation.",
     namePh: "Your name", emailPh: "Your email", msgPh: "Your message",
-    send: "Send enquiry", sent: "Thank you — we will be in touch shortly.",
+    send: "Send enquiry", sent: "Thank you - we will be in touch shortly.",
     footerNav: [["About", "#about"], ["Purchase", "#akquisition"], ["Properties", "#projekte"]],
     close: "Close",
   },
@@ -219,7 +219,7 @@ const T = {
     ],
     projLabel: "Immobilier",
     projTitle: "Projets",
-    projIntro: "Nos projets immobiliers s'étendent sur Zurich, Dubaï et Abu Dhabi. En tant que promoteurs, nous prenons en charge l'ensemble du processus — de l'acquisition des terrains jusqu'à l'achèvement des constructions. Par ailleurs, nous nous engageons également comme investisseurs dans des projets de construction afin d'en garantir le succès et la rentabilité.",
+    projIntro: "Nos projets immobiliers s'étendent sur Zurich, Dubaï et Abu Dhabi. En tant que promoteurs, nous prenons en charge l'ensemble du processus - de l'acquisition des terrains jusqu'à l'achèvement des constructions. Par ailleurs, nous nous engageons également comme investisseurs dans des projets de construction afin d'en garantir le succès et la rentabilité.",
     acqLabel: "Achat",
     acqTitle: "Proposer un terrain",
     acqP1: "Baidas & Baidas achète des terrains constructibles dans de bons et très bons emplacements résidentiels à Zurich, Dubaï et Abu Dhabi, afin d'y édifier des appartements en propriété ou des maisons individuelles de très haute qualité.",
@@ -228,7 +228,7 @@ const T = {
     coLead: "Vous êtes un promoteur établi et reconnu à la recherche d'un partenaire pour co-investir dans votre projet ?",
     coBody: "Baidas & Baidas s'engage comme partenaire fiable en capital et en développement dans des projets de construction sélectionnés à Zurich, Dubaï et Abu Dhabi. Nous serions ravis d'un échange confidentiel.",
     namePh: "Votre nom", emailPh: "Votre e-mail", msgPh: "Votre message",
-    send: "Envoyer", sent: "Merci — nous vous contacterons bientôt.",
+    send: "Envoyer", sent: "Merci - nous vous contacterons bientôt.",
     footerNav: [["À Propos", "#about"], ["Achat", "#akquisition"], ["Immobilier", "#projekte"]],
     close: "Fermer",
   },
@@ -254,7 +254,7 @@ const T = {
     ],
     projLabel: "العقارات",
     projTitle: "المشاريع",
-    projIntro: "تمتدّ مشاريعنا العقارية عبر زيورخ ودبي وأبوظبي. وبصفتنا مطوّرين عقاريين، نتولّى العملية بأكملها — من شراء الأراضي وحتى إنجاز المشاريع الإنشائية. كما نساهم أيضاً كمستثمرين في المشاريع الإنشائية لضمان نجاحها ورِبحيتها.",
+    projIntro: "تمتدّ مشاريعنا العقارية عبر زيورخ ودبي وأبوظبي. وبصفتنا مطوّرين عقاريين، نتولّى العملية بأكملها - من شراء الأراضي وحتى إنجاز المشاريع الإنشائية. كما نساهم أيضاً كمستثمرين في المشاريع الإنشائية لضمان نجاحها ورِبحيتها.",
     acqLabel: "الاستحواذ",
     acqTitle: "اعرض أرضك",
     acqP1: "تشتري بيداس آند بيداس أراضيَ قابلة للبناء في مواقع سكنية جيدة وممتازة في زيورخ ودبي وأبوظبي، لتشييد شققٍ تمليك أو فللٍ سكنية فائقة الجودة عليها.",
@@ -263,7 +263,7 @@ const T = {
     coLead: "هل أنت مطوّر عقاري راسخ وذو سمعة طيبة وتبحث عن شريك للاستثمار المشترك في مشروعك؟",
     coBody: "تشارك بيداس آند بيداس كشريك موثوق في رأس المال والتطوير في مشاريع إنشائية مختارة في زيورخ ودبي وأبوظبي. يسعدنا تواصلك السرّي معنا.",
     namePh: "اسمك", emailPh: "بريدك الإلكتروني", msgPh: "رسالتك",
-    send: "إرسال الطلب", sent: "شكراً جزيلاً — سنتواصل معك قريباً.",
+    send: "إرسال الطلب", sent: "شكراً جزيلاً - سنتواصل معك قريباً.",
     footerNav: [["من نحن", "#about"], ["الاستحواذ", "#akquisition"], ["العقارات", "#projekte"]],
     close: "إغلاق",
   },
@@ -280,7 +280,7 @@ const VIMEO_ID = "";
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xkoawapo";
 // WhatsApp floating button: international number, digits only, no "+" (e.g. "971501234567").
 // Empty = button hidden.
-const WHATSAPP_NUMBER = ""; // hidden for a more exclusive feel — visitors use the contact form / info@baidas.ch. Restore the number to re-enable.
+const WHATSAPP_NUMBER = ""; // hidden for a more exclusive feel - visitors use the contact form / info@baidas.ch. Restore the number to re-enable.
 const WHATSAPP_MSG = "Guten Tag, ich interessiere mich für Baidas & Baidas.";
 // Optional looping construction video under the project gallery.
 // Set a Vimeo ID (preferred) or a local /public path to enable it. Empty = hidden.
@@ -370,7 +370,7 @@ function ProjectCard({ project, statusLabel, statusDone, onOpen }: { project: { 
         boxShadow: hover ? "0 20px 44px -22px rgba(14,27,42,0.38)" : "none",
         transition: "box-shadow 0.6s cubic-bezier(0.22,1,0.36,1)" }}>
       {project.images.map((src, k) => (
-        <Image key={src} src={src} alt={`${project.name} – Immobilienprojekt von Baidas & Baidas`} fill
+        <Image key={src} src={src} alt={`${project.name} - Immobilienprojekt von Baidas & Baidas`} fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
           onClick={() => onOpen(i)}
           style={{ objectFit: "cover", cursor: "pointer",
@@ -728,7 +728,7 @@ export default function Home() {
             <div style={{ position: "relative", width: "100%", maxWidth: 420, aspectRatio: "1 / 1", overflow: "hidden", background: "#E9E3D8" }}>
               <Image
                 src="/team/andreas-baidas-bw.jpg"
-                alt={`${t.founderName} – ${t.founderRole}, Baidas & Baidas`}
+                alt={`${t.founderName} - ${t.founderRole}, Baidas & Baidas`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 400px"
                 style={{ objectFit: "cover", objectPosition: "50% 50%" }}
@@ -819,7 +819,7 @@ export default function Home() {
                   try {
                     const res = await fetch(FORMSPREE_ENDPOINT, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
                     if (res.ok) { setSent(true); form.reset(); }
-                  } catch { /* network error — silently ignore */ }
+                  } catch { /* network error - silently ignore */ }
                 }}
                 style={{ display: "flex", flexDirection: "column", gap: 18 }}>
                 {[[t.namePh, "text", "name"], [t.emailPh, "email", "email"]].map(([ph, ty, nm]) => (
@@ -849,7 +849,7 @@ export default function Home() {
             {PROJECT_VIDEO_VIMEO_ID ? (
               <iframe
                 src={`https://player.vimeo.com/video/${PROJECT_VIDEO_VIMEO_ID}?background=1&autoplay=1&loop=1&muted=1&dnt=1`}
-                allow="autoplay; fullscreen" title="Baidas & Baidas — Bau"
+                allow="autoplay; fullscreen" title="Baidas & Baidas - Bau"
                 style={{ position: "absolute", top: "50%", left: "50%", transform: "translate(-50%,-50%)", width: "100vw", height: "56.25vw", minHeight: "100%", minWidth: "177.78vh", border: 0, pointerEvents: "none" }}
               />
             ) : (

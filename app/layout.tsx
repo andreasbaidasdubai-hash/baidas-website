@@ -30,7 +30,7 @@ const SITE_DESCRIPTION =
 export const metadata: Metadata = {
   metadataBase: new URL("https://baidas.ch"),
   title: {
-    default: "Baidas & Baidas AG — Immobilienentwicklung & Investments",
+    default: "Baidas & Baidas AG - Immobilienentwicklung & Investments",
     template: "%s | Baidas & Baidas AG",
   },
   description: SITE_DESCRIPTION,
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   robots: "index, follow",
   openGraph: {
-    title: "Baidas & Baidas AG — Immobilienentwicklung & Investments",
+    title: "Baidas & Baidas AG - Immobilienentwicklung & Investments",
     description: SITE_DESCRIPTION,
     url: "https://baidas.ch",
     siteName: "Baidas & Baidas AG",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Baidas & Baidas AG — Immobilienentwicklung & Investments",
+    title: "Baidas & Baidas AG - Immobilienentwicklung & Investments",
     description: SITE_DESCRIPTION,
   },
 };
