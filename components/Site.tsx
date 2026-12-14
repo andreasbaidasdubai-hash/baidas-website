@@ -111,12 +111,12 @@ const PROJECT_STATUS: Record<string, string> = {
 
 /* Status label translations (de/en/fr/ar). */
 const STATUS_LABEL: Record<string, Record<Lang, string>> = {
-  aushub:         { de: "Aushub", en: "Excavation", fr: "Terrassement", ar: "الحفر" },
-  rohbau:         { de: "Rohbau", en: "Structural Works", fr: "Gros œuvre", ar: "الأعمال الإنشائية" },
-  innenausbau:    { de: "Innenausbau", en: "Interior Fit-out", fr: "Aménagement intérieur", ar: "التشطيبات الداخلية" },
-  abnahme:        { de: "Abnahme", en: "Handover", fr: "Réception", ar: "التسليم" },
-  fertiggestellt: { de: "Fertiggestellt", en: "Completed", fr: "Achevé", ar: "مكتمل" },
-  realisiert:     { de: "Realisiert", en: "Realised", fr: "Réalisé", ar: "منجز" },
+  aushub:         { de: "Aushub", en: "Excavation", fr: "Terrassement", ru: "Земляные работы", ar: "الحفر" },
+  rohbau:         { de: "Rohbau", en: "Structural Works", fr: "Gros œuvre", ru: "Возведение каркаса", ar: "الأعمال الإنشائية" },
+  innenausbau:    { de: "Innenausbau", en: "Interior Fit-out", fr: "Aménagement intérieur", ru: "Внутренняя отделка", ar: "التشطيبات الداخلية" },
+  abnahme:        { de: "Abnahme", en: "Handover", fr: "Réception", ru: "Приёмка", ar: "التسليم" },
+  fertiggestellt: { de: "Fertiggestellt", en: "Completed", fr: "Achevé", ru: "Завершено", ar: "مكتمل" },
+  realisiert:     { de: "Realisiert", en: "Realised", fr: "Réalisé", ru: "Реализовано", ar: "منجز" },
 };
 const DONE_STATUS = ["fertiggestellt", "realisiert"];
 
@@ -267,9 +267,44 @@ const T = {
     footerNav: [["من نحن", "#about"], ["الاستحواذ", "#akquisition"], ["العقارات", "#projekte"]],
     close: "إغلاق",
   },
+  ru: {
+    nav: [["О нас", "#about"], ["Покупка", "#akquisition"], ["Проекты", "#projekte"]],
+    heroEyebrow: "Девелопмент недвижимости и инвестиции",
+    heroTitle: "Baidas & Baidas",
+    discover: "Подробнее",
+    contactCta: "Контакты",
+    aboutLabel: "О нас",
+    aboutTitle: "Эксклюзивная недвижимость",
+    aboutP: [
+      "Baidas & Baidas строит эксклюзивную недвижимость в тщательно выбранных локациях, сохраняющих свою ценность.",
+      "Мы обещаем создавать и строить высококачественное жильё на эксклюзивных участках, опираясь на архитектуру высочайшего ремесленного совершенства.",
+      "Каждый этап строительства, от планирования до различных стадий реализации, подчинён бескомпромиссным требованиям к качеству: от выбора первоклассных участков и локаций, привлечения ведущих архитекторов с узнаваемым стилем и сотрудничества с отобранными мастерскими до творческого оформления объектов вместе с ведущими дизайнерами интерьеров и ландшафтными архитекторами.",
+    ],
+    founderLabel: "Владелец",
+    founderName: "Андреас Байдас",
+    founderRole: "Девелопер и инвестор",
+    founderP: [
+      "Андреас Байдас - швейцарский девелопер, инвестор и основатель Baidas & Baidas. Он вырос в Лондоне, начал карьеру в девелопменте в Цюрихе и сегодня живёт между Швейцарией и Объединёнными Арабскими Эмиратами.",
+      "Он лично участвует в каждом проекте, от выбора участка и архитектурной концепции до финальной реализации, уделяя особое внимание качеству, дизайну и долгосрочной ценности.",
+    ],
+    projLabel: "Недвижимость",
+    projTitle: "Проекты",
+    projIntro: "Наши проекты недвижимости реализуются в Цюрихе, Дубае и Абу-Даби. Как девелоперы мы берём на себя весь процесс: от приобретения участков до завершения строительства. Кроме того, мы участвуем в строительных проектах как инвесторы, чтобы обеспечить их успех и доходность.",
+    acqLabel: "Покупка",
+    acqTitle: "Предложить участок",
+    acqP1: "Baidas & Baidas покупает участки под застройку в хороших и очень хороших жилых районах Цюриха, Дубая и Абу-Даби, чтобы строить на них квартиры и частные дома особенно высокого качества.",
+    acqP2: "У вас есть подходящий участок или готовый объект, который вы хотите продать? Из соображений конфиденциальности вы, разумеется, можете связаться с нами напрямую и лично. Будем рады вашему обращению.",
+    coTitle: "Соинвестирование",
+    coLead: "Вы известный девелопер с хорошей репутацией и ищете партнёра для соинвестирования в ваш проект?",
+    coBody: "Baidas & Baidas участвует в отобранных строительных проектах в Цюрихе, Дубае и Абу-Даби как надёжный партнёр по капиталу и девелопменту. Будем рады конфиденциальному разговору.",
+    namePh: "Ваше имя", emailPh: "Ваш e-mail", msgPh: "Ваше сообщение",
+    send: "Отправить запрос", sent: "Спасибо - мы свяжемся с вами в ближайшее время.",
+    footerNav: [["О нас", "#about"], ["Покупка", "#akquisition"], ["Недвижимость", "#projekte"]],
+    close: "Закрыть",
+  },
 } as const;
 
-const LANGS = ["de", "en", "fr", "ar"] as const;
+const LANGS = ["de", "en", "fr", "ru", "ar"] as const;
 
 /* ─── DEPLOY CONFIG — fill these in for production ───────────────── */
 // Hero video via Vimeo: upload the video to Vimeo, then paste its numeric ID
@@ -299,6 +334,7 @@ const CAM: Record<string, { label: string; title: string; intro: string }> = {
   de: { label: "Baustelle", title: "Live von der Baustelle", intro: "Ein Blick in Echtzeit auf eines unserer laufenden Bauvorhaben." },
   en: { label: "Construction Site", title: "Live from the Site", intro: "A real-time view of one of our ongoing developments." },
   fr: { label: "Chantier", title: "En direct du chantier", intro: "Une vue en temps réel de l'un de nos projets en cours." },
+  ru: { label: "Стройплощадка", title: "Прямая трансляция со стройки", intro: "Вид на один из наших текущих проектов в реальном времени." },
   ar: { label: "موقع البناء", title: "بث مباشر من موقع البناء", intro: "إطلالة مباشرة على أحد مشاريعنا الجارية." },
 };
 
@@ -412,7 +448,7 @@ function ProjectCard({ project, statusLabel, statusDone, onOpen }: { project: { 
 }
 
 /* Full language names shown inside the dropdown menu (trigger shows the code). */
-const LANG_LABEL: Record<Lang, string> = { de: "Deutsch", en: "English", fr: "Français", ar: "العربية" };
+const LANG_LABEL: Record<Lang, string> = { de: "Deutsch", en: "English", fr: "Français", ru: "Русский", ar: "العربية" };
 
 /* Language selector as a dropdown menu. Trigger shows the active code (DE),
    the panel lists all languages. Closes on outside-click / Escape, and aligns
@@ -565,7 +601,7 @@ export default function Home() {
     else window.location.href = href;
   };
 
-  const portalLabel = lang === "fr" ? "Portail" : lang === "ar" ? "البوابة" : "Portal";
+  const portalLabel = lang === "fr" ? "Portail" : lang === "ar" ? "البوابة" : lang === "ru" ? "Портал" : "Portal";
 
   // When the full-screen mobile menu is open, the header floats over the dark
   // navy overlay, so it must read as "not solid" (white logo/burger).
