@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Site from "@/components/Site";
 import { LanguageProvider } from "@/context/LanguageContext";
 
-const languages = { "de-CH": "/", en: "/en", fr: "/fr", ru: "/ru", ar: "/ar", "x-default": "/" };
+const languages = { "de-CH": "/", en: "/en", fr: "/fr", ar: "/ar", "x-default": "/" };
 
 export const metadata: Metadata = {
   alternates: { canonical: "/", languages },

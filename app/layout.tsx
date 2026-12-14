@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     url: "https://baidas.ch",
     siteName: "Baidas & Baidas AG",
     locale: "de_CH",
-    alternateLocale: ["en_US", "fr_FR", "ru_RU", "ar_AE"],
+    alternateLocale: ["en_US", "fr_FR", "ar_AE"],
     type: "website",
   },
   twitter: {
@@ -108,7 +108,7 @@ const JSON_LD = {
       name: "Baidas & Baidas AG",
       url: "https://baidas.ch",
       publisher: { "@id": "https://baidas.ch/#organization" },
-      inLanguage: ["de", "en", "fr", "ru", "ar"],
+      inLanguage: ["de", "en", "fr", "ar"],
     },
   ],
 };

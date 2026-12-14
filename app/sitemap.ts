@@ -5,12 +5,11 @@ const languages = {
   "de-CH": `${BASE}/`,
   en: `${BASE}/en`,
   fr: `${BASE}/fr`,
-  ru: `${BASE}/ru`,
   ar: `${BASE}/ar`,
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ["", "/en", "/fr", "/ru", "/ar"].map((path) => ({
+  return ["", "/en", "/fr", "/ar"].map((path) => ({
     url: `${BASE}${path}`,
     lastModified: new Date(),
     changeFrequency: "monthly",
