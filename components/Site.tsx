@@ -275,9 +275,9 @@ const ART: Record<Lang, { label: string; title: string; text: string; link: stri
 };
 /* The first picture is shown whole at full width; `focus` keeps each building in frame when cropped. */
 const ART_PHOTOS = [
-  { src: "/art/zayed.jpg", name: "Zayed National Museum", focus: "50% 50%" },
-  { src: "/art/louvre.jpg", name: "Louvre Abu Dhabi", focus: "50% 40%" },
-  { src: "/art/guggenheim.jpg", name: "Guggenheim Abu Dhabi", focus: "55% 60%" },
+  { src: "/art/zayed-g.jpg", name: "Zayed National Museum", focus: "50% 50%" },
+  { src: "/art/louvre-g.jpg", name: "Louvre Abu Dhabi", focus: "50% 40%" },
+  { src: "/art/guggenheim-g.jpg", name: "Guggenheim Abu Dhabi", focus: "55% 60%" },
 ];
 
 /* original brand mark (icon extracted from logo.svg) — recolors via `color` */
