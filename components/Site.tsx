@@ -737,7 +737,7 @@ export default function Home() {
               <h3 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "clamp(2rem,4vw,3rem)", color: INK, lineHeight: 1.1, letterSpacing: "-0.03em", margin: 0, textWrap: "balance" }}>{ART[lang].title}</h3>
             </Reveal>
             <Reveal delay={0.1}>
-              <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "clamp(1.05rem,1.6vw,1.25rem)", letterSpacing: "-0.01em", lineHeight: 1.65, color: INK, margin: "0 0 26px" }}>{ART[lang].text}</p>
+              <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY, margin: "0 0 26px", maxWidth: "60ch" }}>{ART[lang].text}</p>
               <a href="/grove.html" style={{ display: "inline-block", fontFamily: "var(--font-geist-sans)", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#fff", background: INK, borderRadius: 999, padding: "15px 26px", textDecoration: "none" }}>{ART[lang].link}</a>
             </Reveal>
           </div>
