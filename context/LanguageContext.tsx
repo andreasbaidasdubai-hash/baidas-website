@@ -1,7 +1,7 @@
 "use client";
 import { createContext, useContext, useState } from "react";
 
-export type Lang = "de" | "en" | "fr" | "ar";
+export type Lang = "de" | "en" | "fr";
 
 const LanguageContext = createContext<{ lang: Lang; setLang: (l: Lang) => void }>({
   lang: "de",

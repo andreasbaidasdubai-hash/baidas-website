@@ -39,10 +39,9 @@ const TITLE: Record<Lang, string> = {
   de: "Schweizer Handwerkskunst.",
   en: "Swiss craftsmanship.",
   fr: "Le savoir-faire suisse.",
-  ar: "الحِرفية السويسرية.",
 };
 
-const LOCALE: Record<Lang, string> = { de: "de-CH", en: "en-GB", fr: "fr-CH", ar: "ar-AE" };
+const LOCALE: Record<Lang, string> = { de: "de-CH", en: "en-GB", fr: "fr-CH" };
 
 const src = (size: "s" | "l", i: number) => `/zeitraffer/${size}/${String(i + 1).padStart(3, "0")}.webp`;
 
