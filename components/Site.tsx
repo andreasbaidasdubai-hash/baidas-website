@@ -275,9 +275,9 @@ const ART: Record<Lang, { label: string; title: string; text: string; link: stri
 };
 /* The first picture is the large one; `focus` keeps each building in frame when cropped. */
 const ART_PHOTOS = [
-  { src: "/grove/zayed-national-museum.jpg", name: "Zayed National Museum", focus: "50% 55%" },
-  { src: "/grove/louvre-abu-dhabi.jpg", name: "Louvre Abu Dhabi", focus: "50% 35%" },
-  { src: "/grove/guggenheim-museum.jpg", name: "Guggenheim Abu Dhabi", focus: "50% 35%" },
+  { src: "/art/zayed.jpg", name: "Zayed National Museum", focus: "55% 50%" },
+  { src: "/art/louvre.jpg", name: "Louvre Abu Dhabi", focus: "50% 40%" },
+  { src: "/art/guggenheim.jpg", name: "Guggenheim Abu Dhabi", focus: "55% 60%" },
 ];
 
 /* original brand mark (icon extracted from logo.svg) — recolors via `color` */
@@ -738,7 +738,7 @@ export default function Home() {
             </Reveal>
             <Reveal delay={0.1}>
               <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY, margin: "0 0 26px", maxWidth: "60ch" }}>{ART[lang].text}</p>
-              <a href="/grove.html" style={{ display: "inline-block", fontFamily: "var(--font-geist-sans)", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#fff", background: INK, borderRadius: 999, padding: "15px 26px", textDecoration: "none" }}>{ART[lang].link}</a>
+              <a href="/grove" style={{ display: "inline-block", fontFamily: "var(--font-geist-sans)", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#fff", background: INK, borderRadius: 999, padding: "15px 26px", textDecoration: "none" }}>{ART[lang].link}</a>
             </Reveal>
           </div>
           <Reveal>
