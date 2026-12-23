@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import { motion, useReducedMotion, AnimatePresence } from "motion/react";
 import { useLang, type Lang } from "@/context/LanguageContext";
 import { Reveal } from "@/components/Reveal";
+import { Zeitraffer } from "@/components/Zeitraffer";
 
 /* ─── PALETTE — beyond-style: white / cream / ink ────────────────── */
 const INK   = "#16181A";   // headings, nav-solid, footer
@@ -578,7 +579,7 @@ export default function Home() {
   };
 
   return (
-    <main style={{ background: "#fff", overflowX: "hidden" }}>
+    <main style={{ background: "#fff", overflowX: "clip" }}>
       {/* ── NAV ── */}
       <motion.header
         initial={reduce ? false : { y: -20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.8 }}
@@ -718,6 +719,9 @@ export default function Home() {
             <Reveal delay={0.3}><p style={{ fontFamily: "var(--font-geist-sans)", fontSize: 15, lineHeight: 1.85, color: BODY, margin: 0 }}>{t.aboutP[2]}</p></Reveal>
           </div>
         </div>
+
+        {/* ── BUILD PROGRESS — scroll to watch the house go up ── */}
+        <Zeitraffer lang={lang} />
 
         {/* ── FOUNDER — Andreas Baidas portrait + short intro ── */}
         <div
