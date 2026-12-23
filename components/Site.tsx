@@ -267,6 +267,19 @@ const CAM: Record<string, { label: string; title: string; intro: string }> = {
   fr: { label: "Chantier", title: "En direct du chantier", intro: "Une vue en temps réel de l'un de nos projets en cours." },
 };
 
+/* Under the founder's profile: his love of art, and the invitation to stay at Grove. */
+const ART: Record<Lang, { label: string; title: string; text: string; link: string }> = {
+  de: { label: "Kunst & Kultur", title: "Zuhause bei der Kunst.", text: "Andreas Baidas ist in London zwischen dem V&A, dem Natural History Museum und dem Science Museum aufgewachsen. Dort hat er seine Leidenschaft für Kunst und Architektur entdeckt. Wer heute Louvre, Guggenheim und Zayed National Museum erleben möchte, ist bald eingeladen, in unseren Grove Apartments zu wohnen, mitten im Kulturviertel von Abu Dhabi.", link: "Grove Apartments entdecken" },
+  en: { label: "Art & Culture", title: "At home with art.", text: "Andreas Baidas grew up in London among the V&A, the Natural History Museum and the Science Museum. That is where he discovered his passion for art and architecture. To experience the Louvre, Guggenheim and Zayed National Museum today, you are soon invited to stay at our Grove Apartments, in the heart of Abu Dhabi's Cultural District.", link: "Discover Grove Apartments" },
+  fr: { label: "Art & Culture", title: "Chez vous, près de l'art.", text: "Andreas Baidas a grandi à Londres, entre le V&A, le Natural History Museum et le Science Museum. C'est là qu'il a découvert sa passion pour l'art et l'architecture. Pour vivre aujourd'hui le Louvre, le Guggenheim et le musée national Zayed, vous serez bientôt invités à séjourner dans nos Grove Apartments, au cœur du district culturel d'Abu Dhabi.", link: "Découvrir les Grove Apartments" },
+};
+/* The first picture is the large one; `focus` keeps each building in frame when cropped. */
+const ART_PHOTOS = [
+  { src: "/grove/zayed-national-museum.jpg", name: "Zayed National Museum", focus: "50% 55%" },
+  { src: "/grove/louvre-abu-dhabi.jpg", name: "Louvre Abu Dhabi", focus: "50% 35%" },
+  { src: "/grove/guggenheim-museum.jpg", name: "Guggenheim Abu Dhabi", focus: "50% 35%" },
+];
+
 /* original brand mark (icon extracted from logo.svg) — recolors via `color` */
 function LogoIcon({ color, size = 42 }: { color: string; size?: number }) {
   return (
@@ -714,6 +727,29 @@ export default function Home() {
                 {para}
               </p>
             ))}
+          </Reveal>
+        </div>
+              {/* ── ART — an editorial spread: words first, then one large picture beside two small ── */}
+        <div style={{ marginTop: "clamp(4.5rem,9vw,7rem)", paddingTop: "clamp(3rem,6vw,4.5rem)", borderTop: `1px solid ${LINE}` }}>
+          <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr]" style={{ gap: "clamp(1.25rem,5vw,5rem)", alignItems: "start" }}>
+            <Reveal>
+              <Eyebrow>{ART[lang].label}</Eyebrow>
+              <h3 style={{ fontFamily: "var(--font-geist-sans)", fontWeight: 600, fontSize: "clamp(2rem,4vw,3rem)", color: INK, lineHeight: 1.1, letterSpacing: "-0.03em", margin: 0, textWrap: "balance" }}>{ART[lang].title}</h3>
+            </Reveal>
+            <Reveal delay={0.1}>
+              <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "clamp(1.05rem,1.6vw,1.25rem)", letterSpacing: "-0.01em", lineHeight: 1.65, color: INK, margin: "0 0 26px" }}>{ART[lang].text}</p>
+              <a href="/grove.html" style={{ display: "inline-block", fontFamily: "var(--font-geist-sans)", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#fff", background: INK, borderRadius: 999, padding: "15px 26px", textDecoration: "none" }}>{ART[lang].link}</a>
+            </Reveal>
+          </div>
+          <Reveal>
+            <div className="grid grid-cols-2 lg:grid-cols-[1.62fr_1fr] lg:grid-rows-2 lg:h-[clamp(420px,46vw,560px)]" style={{ gap: "clamp(8px,1.2vw,16px)", marginTop: "clamp(2.25rem,4vw,3.5rem)" }}>
+              {ART_PHOTOS.map((p, i) => (
+                <figure key={p.src} className={i === 0 ? "col-span-2 aspect-[4/3] lg:col-span-1 lg:row-span-2 lg:aspect-auto" : "aspect-square lg:aspect-auto"} style={{ position: "relative", margin: 0, overflow: "hidden", background: "#E9E3D8" }}>
+                  <Image src={p.src} alt={p.name} fill sizes={i === 0 ? "(max-width: 1024px) 100vw, 700px" : "(max-width: 1024px) 50vw, 430px"} style={{ objectFit: "cover", objectPosition: p.focus }} />
+                  <figcaption style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "36px 14px 12px", background: "linear-gradient(transparent, rgba(0,0,0,0.55))", fontFamily: "var(--font-geist-sans)", fontSize: 12, fontWeight: 500, color: "#fff" }}>{p.name}</figcaption>
+                </figure>
+              ))}
+            </div>
           </Reveal>
         </div>
       </section>
