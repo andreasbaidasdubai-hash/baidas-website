@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
     return [{ source: "/grove", destination: "/grove.html" }];
   },
   images: {
+    qualities: [75, 92],
     remotePatterns: [
       {
         protocol: "https",
