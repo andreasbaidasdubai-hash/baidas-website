@@ -269,13 +269,13 @@ const CAM: Record<string, { label: string; title: string; intro: string }> = {
 
 /* Under the founder's profile: his love of art, and the invitation to stay at Grove. */
 const ART: Record<Lang, { label: string; title: string; text: string; link: string }> = {
-  de: { label: "Kunst & Kultur", title: "Zuhause bei der Kunst.", text: "Andreas Baidas ist in London zwischen dem Victoria & Albert Museum, dem Natural History Museum und dem Science Museum aufgewachsen. Dort hat er seine Leidenschaft für Kunst und Architektur entdeckt. Wer heute Louvre, Guggenheim und Zayed National Museum erleben möchte, ist bald eingeladen, in unseren Grove Apartments zu wohnen, mitten im Kulturviertel von Abu Dhabi.", link: "Grove Apartments entdecken" },
-  en: { label: "Art & Culture", title: "At home with art.", text: "Andreas Baidas grew up in London among the Victoria & Albert Museum, the Natural History Museum and the Science Museum. That is where he discovered his passion for art and architecture. To experience the Louvre, Guggenheim and Zayed National Museum today, you are soon invited to stay at our Grove Apartments, in the heart of Abu Dhabi's Cultural District.", link: "Discover Grove Apartments" },
-  fr: { label: "Art & Culture", title: "Chez vous, près de l'art.", text: "Andreas Baidas a grandi à Londres, entre le Victoria & Albert Museum, le Natural History Museum et le Science Museum. C'est là qu'il a découvert sa passion pour l'art et l'architecture. Pour vivre aujourd'hui le Louvre, le Guggenheim et le musée national Zayed, vous serez bientôt invités à séjourner dans nos Grove Apartments, au cœur du district culturel d'Abu Dhabi.", link: "Découvrir les Grove Apartments" },
+  de: { label: "Kunst & Kultur", title: "Zuhause bei Kunst & Architektur.", text: "Andreas Baidas ist in London zwischen dem Victoria & Albert Museum, dem Natural History Museum und dem Science Museum aufgewachsen. Dort hat er seine Leidenschaft für Kunst und Architektur entdeckt. Wer heute Louvre, Guggenheim und Zayed National Museum erleben möchte, ist bald eingeladen, in unseren Grove Apartments zu wohnen, mitten im Kulturviertel von Abu Dhabi.", link: "Grove Apartments entdecken" },
+  en: { label: "Art & Culture", title: "At home with art & architecture.", text: "Andreas Baidas grew up in London among the Victoria & Albert Museum, the Natural History Museum and the Science Museum. That is where he discovered his passion for art and architecture. To experience the Louvre, Guggenheim and Zayed National Museum today, you are soon invited to stay at our Grove Apartments, in the heart of Abu Dhabi's Cultural District.", link: "Discover Grove Apartments" },
+  fr: { label: "Art & Culture", title: "Chez vous, près de l'art et de l'architecture.", text: "Andreas Baidas a grandi à Londres, entre le Victoria & Albert Museum, le Natural History Museum et le Science Museum. C'est là qu'il a découvert sa passion pour l'art et l'architecture. Pour vivre aujourd'hui le Louvre, le Guggenheim et le musée national Zayed, vous serez bientôt invités à séjourner dans nos Grove Apartments, au cœur du district culturel d'Abu Dhabi.", link: "Découvrir les Grove Apartments" },
 };
-/* The first picture is the large one; `focus` keeps each building in frame when cropped. */
+/* The first picture is shown whole at full width; `focus` keeps each building in frame when cropped. */
 const ART_PHOTOS = [
-  { src: "/art/zayed.jpg", name: "Zayed National Museum", focus: "55% 50%" },
+  { src: "/art/zayed.jpg", name: "Zayed National Museum", focus: "50% 50%" },
   { src: "/art/louvre.jpg", name: "Louvre Abu Dhabi", focus: "50% 40%" },
   { src: "/art/guggenheim.jpg", name: "Guggenheim Abu Dhabi", focus: "55% 60%" },
 ];
@@ -729,7 +729,7 @@ export default function Home() {
             ))}
           </Reveal>
         </div>
-              {/* ── ART — an editorial spread: words first, then one large picture beside two small ── */}
+              {/* ── ART — words first, then one full-width picture with two below ── */}
         <div style={{ marginTop: "clamp(4.5rem,9vw,7rem)", paddingTop: "clamp(3rem,6vw,4.5rem)", borderTop: `1px solid ${LINE}` }}>
           <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr]" style={{ gap: "clamp(1.25rem,5vw,5rem)", alignItems: "start" }}>
             <Reveal>
@@ -742,10 +742,10 @@ export default function Home() {
             </Reveal>
           </div>
           <Reveal>
-            <div className="grid grid-cols-2 lg:grid-cols-[1.62fr_1fr] lg:grid-rows-2 lg:h-[clamp(420px,46vw,560px)]" style={{ gap: "clamp(8px,1.2vw,16px)", marginTop: "clamp(2.25rem,4vw,3.5rem)" }}>
+            <div className="grid grid-cols-2" style={{ gap: "clamp(8px,1.2vw,16px)", marginTop: "clamp(2.25rem,4vw,3.5rem)" }}>
               {ART_PHOTOS.map((p, i) => (
-                <figure key={p.src} className={i === 0 ? "col-span-2 aspect-[4/3] lg:col-span-1 lg:row-span-2 lg:aspect-auto" : "aspect-square lg:aspect-auto"} style={{ position: "relative", margin: 0, overflow: "hidden", background: "#E9E3D8" }}>
-                  <Image src={p.src} alt={p.name} fill sizes={i === 0 ? "(max-width: 1024px) 100vw, 700px" : "(max-width: 1024px) 50vw, 430px"} style={{ objectFit: "cover", objectPosition: p.focus }} />
+                <figure key={p.src} className={i === 0 ? "col-span-2 aspect-video" : "aspect-square lg:aspect-[16/10]"} style={{ position: "relative", margin: 0, overflow: "hidden", background: "#E9E3D8" }}>
+                  <Image src={p.src} alt={p.name} fill quality={92} sizes={i === 0 ? "(max-width: 1180px) 100vw, 1180px" : "(max-width: 1180px) 50vw, 590px"} style={{ objectFit: "cover", objectPosition: p.focus }} />
                   <figcaption style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "36px 14px 12px", background: "linear-gradient(transparent, rgba(0,0,0,0.55))", fontFamily: "var(--font-geist-sans)", fontSize: 12, fontWeight: 500, color: "#fff" }}>{p.name}</figcaption>
                 </figure>
               ))}
