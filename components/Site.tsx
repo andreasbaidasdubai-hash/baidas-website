@@ -110,14 +110,14 @@ const PROJECT_STATUS: Record<string, string> = {
   "Grove Residences, Saadiyat": "abnahme",
 };
 
-/* Status label translations (de/en/fr/ar). */
+/* Status label translations (de/en/fr). */
 const STATUS_LABEL: Record<string, Record<Lang, string>> = {
-  aushub:         { de: "Aushub", en: "Excavation", fr: "Terrassement", ar: "الحفر" },
-  rohbau:         { de: "Rohbau", en: "Structural Works", fr: "Gros œuvre", ar: "الأعمال الإنشائية" },
-  innenausbau:    { de: "Innenausbau", en: "Interior Fit-out", fr: "Aménagement intérieur", ar: "التشطيبات الداخلية" },
-  abnahme:        { de: "Abnahme", en: "Handover", fr: "Réception", ar: "التسليم" },
-  fertiggestellt: { de: "Fertiggestellt", en: "Completed", fr: "Achevé", ar: "مكتمل" },
-  realisiert:     { de: "Realisiert", en: "Realised", fr: "Réalisé", ar: "منجز" },
+  aushub:         { de: "Aushub", en: "Excavation", fr: "Terrassement" },
+  rohbau:         { de: "Rohbau", en: "Structural Works", fr: "Gros œuvre" },
+  innenausbau:    { de: "Innenausbau", en: "Interior Fit-out", fr: "Aménagement intérieur" },
+  abnahme:        { de: "Abnahme", en: "Handover", fr: "Réception" },
+  fertiggestellt: { de: "Fertiggestellt", en: "Completed", fr: "Achevé" },
+  realisiert:     { de: "Realisiert", en: "Realised", fr: "Réalisé" },
 };
 const DONE_STATUS = ["fertiggestellt", "realisiert"];
 
@@ -233,44 +233,9 @@ const T = {
     footerNav: [["À Propos", "#about"], ["Achat", "#akquisition"], ["Immobilier", "#projekte"]],
     close: "Fermer",
   },
-  ar: {
-    nav: [["من نحن", "#about"], ["الاستحواذ", "#akquisition"], ["المشاريع", "#projekte"]],
-    heroEyebrow: "تطوير عقاري واستثمارات",
-    heroTitle: "Baidas & Baidas",
-    discover: "اكتشف",
-    contactCta: "تواصل",
-    aboutLabel: "من نحن",
-    aboutTitle: "عقارات حصرية",
-    aboutP: [
-      "تبني بيداس آند بيداس عقارات حصرية في مواقع مختارة بعناية وذات قيمة عالية.",
-      "إنّ تطوير وبناء عقارات سكنية فاخرة على أراضٍ حصرية، استناداً إلى فنّ معماري يبلغ أعلى درجات الإتقان الحِرفي، هو وعدنا.",
-      "تخضع جميع مراحل البناء، من التخطيط وحتى مختلف مراحل التنفيذ، لمعيار جودة لا يقبل المساومة: من اختيار الأراضي والمواقع من الطراز الأول، وتكليف نخبة من المعماريين أصحاب الطابع المميّز، والتعاون مع ورشٍ حِرفية منتقاة، وصولاً إلى التصميم الإبداعي للمشاريع بالتعاون مع روّاد مصممي الديكور الداخلي ومهندسي تنسيق الحدائق.",
-    ],
-    founderLabel: "المالك",
-    founderName: "أندرياس بيداس",
-    founderRole: "مطوّر عقاري ومستثمر",
-    founderP: [
-      "أندرياس بيداس مطوّر عقاري سويسري ومستثمر ومؤسس بيداس آند بيداس. نشأ في لندن، وبدأ مسيرته المهنية في مجال التطوير العقاري في زيورخ، ويتنقّل اليوم بين سويسرا ودولة الإمارات العربية المتحدة.",
-      "يشارك شخصياً في كل مشروع، من اختيار الموقع والتوجيه المعماري وصولاً إلى التنفيذ النهائي، مع تركيز واضح على الجودة والتصميم والقيمة على المدى الطويل.",
-    ],
-    projLabel: "العقارات",
-    projTitle: "المشاريع",
-    projIntro: "تمتدّ مشاريعنا العقارية عبر زيورخ ودبي وأبوظبي. وبصفتنا مطوّرين عقاريين، نتولّى العملية بأكملها - من شراء الأراضي وحتى إنجاز المشاريع الإنشائية. كما نساهم أيضاً كمستثمرين في المشاريع الإنشائية لضمان نجاحها ورِبحيتها.",
-    acqLabel: "الاستحواذ",
-    acqTitle: "اعرض أرضك",
-    acqP1: "تشتري بيداس آند بيداس أراضيَ قابلة للبناء في مواقع سكنية جيدة وممتازة في زيورخ ودبي وأبوظبي، لتشييد شققٍ تمليك أو فللٍ سكنية فائقة الجودة عليها.",
-    acqP2: "هل لديك أرض مناسبة أو عقار قائم وترغب في عرضه للبيع؟ يمكنك بالطبع التواصل معنا مباشرةً وبشكل شخصي حفاظاً على السرّية. يسعدنا تواصلك معنا.",
-    coTitle: "الاستثمار المشترك",
-    coLead: "هل أنت مطوّر عقاري راسخ وذو سمعة طيبة وتبحث عن شريك للاستثمار المشترك في مشروعك؟",
-    coBody: "تشارك بيداس آند بيداس كشريك موثوق في رأس المال والتطوير في مشاريع إنشائية مختارة في زيورخ ودبي وأبوظبي. يسعدنا تواصلك السرّي معنا.",
-    namePh: "اسمك", emailPh: "بريدك الإلكتروني", msgPh: "رسالتك",
-    send: "إرسال الطلب", sent: "شكراً جزيلاً - سنتواصل معك قريباً.",
-    footerNav: [["من نحن", "#about"], ["الاستحواذ", "#akquisition"], ["العقارات", "#projekte"]],
-    close: "إغلاق",
-  },
 } as const;
 
-const LANGS = ["de", "en", "fr", "ar"] as const;
+const LANGS = ["de", "en", "fr"] as const;
 
 /* ─── DEPLOY CONFIG — fill these in for production ───────────────── */
 // Hero video via Vimeo: upload the video to Vimeo, then paste its numeric ID
@@ -300,7 +265,6 @@ const CAM: Record<string, { label: string; title: string; intro: string }> = {
   de: { label: "Baustelle", title: "Live von der Baustelle", intro: "Ein Blick in Echtzeit auf eines unserer laufenden Bauvorhaben." },
   en: { label: "Construction Site", title: "Live from the Site", intro: "A real-time view of one of our ongoing developments." },
   fr: { label: "Chantier", title: "En direct du chantier", intro: "Une vue en temps réel de l'un de nos projets en cours." },
-  ar: { label: "موقع البناء", title: "بث مباشر من موقع البناء", intro: "إطلالة مباشرة على أحد مشاريعنا الجارية." },
 };
 
 /* original brand mark (icon extracted from logo.svg) — recolors via `color` */
@@ -413,7 +377,7 @@ function ProjectCard({ project, statusLabel, statusDone, onOpen }: { project: { 
 }
 
 /* Full language names shown inside the dropdown menu (trigger shows the code). */
-const LANG_LABEL: Record<Lang, string> = { de: "Deutsch", en: "English", fr: "Français", ar: "العربية" };
+const LANG_LABEL: Record<Lang, string> = { de: "Deutsch", en: "English", fr: "Français" };
 
 /* Language selector as a dropdown menu. Trigger shows the active code (DE),
    the panel lists all languages. Closes on outside-click / Escape, and aligns
@@ -554,10 +518,8 @@ export default function Home() {
     return () => window.removeEventListener("scroll", fn);
   }, []);
 
-  // Arabic reads right-to-left — flip document direction + language
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   }, [lang]);
 
   const goTo = (href: string) => {
@@ -566,7 +528,7 @@ export default function Home() {
     else window.location.href = href;
   };
 
-  const portalLabel = lang === "fr" ? "Portail" : lang === "ar" ? "البوابة" : "Portal";
+  const portalLabel = lang === "fr" ? "Portail" : "Portal";
 
   // When the full-screen mobile menu is open, the header floats over the dark
   // navy overlay, so it must read as "not solid" (white logo/burger).
@@ -643,7 +605,7 @@ export default function Home() {
             <motion.nav
               initial="hidden" animate="show"
               variants={{ hidden: {}, show: { transition: { staggerChildren: reduce ? 0 : 0.07, delayChildren: reduce ? 0 : 0.08 } } }}
-              style={{ display: "flex", flexDirection: "column", gap: "clamp(4px,2vh,16px)", alignItems: lang === "ar" ? "flex-end" : "flex-start" }}>
+              style={{ display: "flex", flexDirection: "column", gap: "clamp(4px,2vh,16px)", alignItems: "flex-start" }}>
               {[...t.nav, [portalLabel, "https://portal.baidas.ch"], [t.contactCta, "#kontakt"]].map(([l, h]) => {
                 const external = h.startsWith("http");
                 const linkStyle: React.CSSProperties = { background: "none", border: "none", padding: "5px 0", cursor: "pointer", textDecoration: "none", color: "#fff", fontFamily: "var(--font-geist-sans)", fontSize: "clamp(27px,7.6vw,36px)", fontWeight: 500, letterSpacing: "0.09em", textTransform: "uppercase", lineHeight: 1.12, display: "inline-flex", alignItems: "center", gap: 12 };
@@ -659,7 +621,7 @@ export default function Home() {
 
             <motion.div
               initial={reduce ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: reduce ? 0 : 0.4, duration: 0.5 }}
-              style={{ display: "flex", gap: 20, alignItems: "center", justifyContent: lang === "ar" ? "flex-end" : "flex-start" }}>
+              style={{ display: "flex", gap: 20, alignItems: "center", justifyContent: "flex-start" }}>
               {LANGS.map(l => (
                 <a key={l} href={l === "de" ? "/" : "/" + l}
                   style={{ color: "#fff", textDecoration: "none", fontFamily: "var(--font-geist-sans)", fontSize: 12.5, letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: l === lang ? 600 : 400, opacity: l === lang ? 1 : 0.5 }}>
