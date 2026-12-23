@@ -276,7 +276,7 @@ const ART: Record<Lang, { label: string; title: string; text: string; link: stri
 /* The first picture is shown whole at full width; `focus` keeps each building in frame when cropped. */
 const ART_PHOTOS = [
   { src: "/art/zayed-2.jpg", name: "Zayed National Museum", focus: "50% 50%" },
-  { src: "/art/louvre-g.jpg", name: "Louvre Abu Dhabi", focus: "50% 40%" },
+  { src: "/art/louvre-2.jpg", name: "Louvre Abu Dhabi", focus: "50% 55%" },
   { src: "/art/guggenheim-g.jpg", name: "Guggenheim Abu Dhabi", focus: "55% 60%" },
 ];
 
